@@ -4,6 +4,9 @@
 /* Print Styling */
 @media print {
 
+    h1{
+        color: pink;
+    }
     
 
 }
